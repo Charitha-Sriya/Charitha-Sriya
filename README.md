@@ -117,7 +117,6 @@ Every problem solved, every project completed, and every lesson learned contribu
 
 - 📧 Email: deevicharitha@gmail.com  
 - 🔗 LinkedIn: [linkedin.com/in/charitha-deevi-8a35882b5](https://linkedin.com/in/charitha-deevi-8a35882b5)
-- 📱 Phone: 9063563247
 
 ---
 
